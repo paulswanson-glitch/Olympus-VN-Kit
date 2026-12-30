@@ -10,7 +10,7 @@ A kit for making visual novels in Olympus, and a short one made with it: **The M
 The pictures and sounds are stand-ins, made by `Tools/make_art.py` and `Tools/make_sounds.py`. Put real ones over the
 files of the same name.
 
-It needs an Olympus with the VN kit's engine parts (branch `vn-kit`).
+It needs an Olympus from 2026-12-30 or later, which has the VN kit and its engine parts.
 
 ## The features, and where the demo uses them
 
