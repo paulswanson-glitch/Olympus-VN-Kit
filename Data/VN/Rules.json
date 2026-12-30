@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "id": "rules",
+      "title": {
+        "name": "The Midnight Platform",
+        "subtitle": "",
+        "background": "rainy_platform",
+        "music": "rain"
+      },
+      "affectionStages": [
+        {
+          "name": "Stranger",
+          "from": -100
+        },
+        {
+          "name": "Company",
+          "from": 2
+        }
+      ],
+      "sounds": {
+        "choose": "choose",
+        "item": "item"
+      }
+    }
+  ]
+}

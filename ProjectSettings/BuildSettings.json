@@ -1,0 +1,9 @@
+{
+  "title": "The Midnight Platform",
+  "firstScene": "Scenes/Story.scene",
+  "width": 1600,
+  "height": 900,
+  "fullscreen": false,
+  "developmentBuild": false,
+  "output": ""
+}

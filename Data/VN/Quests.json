@@ -1,0 +1,12 @@
+{
+  "rows": [
+    {
+      "id": "last_train",
+      "name": "The last train",
+      "stages": [
+        "The 11:48 is delayed. Indefinitely.",
+        "The train came."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "olympus_data": 1,
+  "table": "Cards",
+  "rows": [
+    {
+      "id": "the_midnight_platform",
+      "name": "The Midnight Platform",
+      "start": true,
+      "background": "rainy_platform",
+      "music": "rain",
+      "pages": [
+        {
+          "speaker": "",
+          "text": "The rain hits the tin roof of the platform in a steady, heavy rhythm. It is 11:58 PM.",
+          "mood": "",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "",
+          "text": "The last train into the city was supposed to arrive ten minutes ago.",
+          "mood": "",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Maya",
+          "text": "Did I read the timetable wrong? No... it definitely said 11:48.",
+          "mood": "worried",
+          "voice": "",
+          "directions": [
+            "show maya left"
+          ]
+        },
+        {
+          "speaker": "Intercom",
+          "text": "\"Attention passengers. The 11:48 express is... delayed. Indefinitely.\"",
+          "mood": "",
+          "voice": "",
+          "directions": [
+            "sound chime",
+            "quest last_train 1"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "text": "Indefinitely? You can't just say indefinitely at midnight!",
+          "mood": "surprised",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Julian",
+          "text": "They can when the track ahead is flooded. Though I'll admit, the announcer has a flair for the dramatic.",
+          "mood": "calm",
+          "voice": "",
+          "directions": [
+            "show julian right",
+            "note flood"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "text": "Oh! Sorry, I didn't see you standing there. Do you work for the line?",
+          "mood": "surprised",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Julian",
+          "text": "In a manner of speaking. I keep the lights on when the trains stop running.",
+          "mood": "",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Julian",
+          "text": "You look like you've had a long night. Coffee? There's a thermos in the booth.",
+          "mood": "smile",
+          "voice": "",
+          "directions": []
+        }
+      ],
+      "choices": [
+        {
+          "text": "Yes, please. I'd really appreciate that.",
+          "next": "yes_please",
+          "onlyIf": "",
+          "showLocked": false,
+          "directions": [
+            "affection julian +2",
+            "give thermos"
+          ]
+        },
+        {
+          "text": "No thanks, I'll just wait out here.",
+          "next": "no_thanks",
+          "onlyIf": "",
+          "showLocked": false,
+          "directions": [
+            "affection julian -1"
+          ]
+        }
+      ],
+      "next": "",
+      "ending": "",
+      "mapX": 60.0,
+      "mapY": 220.0,
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "passage": "1"
+    },
+    {
+      "id": "yes_please",
+      "name": "Yes, Please",
+      "start": false,
+      "background": "rainy_platform",
+      "music": "",
+      "pages": [
+        {
+          "speaker": "Maya",
+          "text": "Yes, please. My hands are completely numb.",
+          "mood": "happy",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Julian",
+          "text": "Good choice. Black, no sugar—hope you don't mind. It's the only thing keeping me awake.",
+          "mood": "smile",
+          "voice": "",
+          "directions": [
+            "fact julian coffee"
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "text": "",
+          "next": "right_on_time",
+          "onlyIf": "",
+          "showLocked": false,
+          "directions": []
+        }
+      ],
+      "next": "",
+      "ending": "",
+      "mapX": 340.0,
+      "mapY": 90.0,
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "passage": "2"
+    },
+    {
+      "id": "no_thanks",
+      "name": "No Thanks",
+      "start": false,
+      "background": "rainy_platform",
+      "music": "",
+      "pages": [
+        {
+          "speaker": "Maya",
+          "text": "No thanks, I'll just wait out here. I don't want to miss the train if it shows up.",
+          "mood": "worried",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Julian",
+          "text": "Suit yourself. Though I promise you, you'll hear it long before you see it.",
+          "mood": "calm",
+          "voice": "",
+          "directions": []
+        }
+      ],
+      "choices": [
+        {
+          "text": "",
+          "next": "right_on_time",
+          "onlyIf": "",
+          "showLocked": false,
+          "directions": []
+        }
+      ],
+      "next": "",
+      "ending": "",
+      "mapX": 340.0,
+      "mapY": 350.0,
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "passage": "3"
+    },
+    {
+      "id": "right_on_time",
+      "name": "Right On Time",
+      "start": false,
+      "background": "rainy_platform",
+      "music": "",
+      "pages": [
+        {
+          "speaker": "",
+          "text": "The wind picks up, rattling the loose metal sign above the benches.",
+          "mood": "",
+          "voice": "",
+          "directions": [
+            "sound wind",
+            "shake 0.4"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "text": "So... how long have you worked at this station? I take this route every day, and I've never seen you.",
+          "mood": "calm",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "Julian",
+          "text": "That's because I only take the midnight shift. Most people are smart enough to be in bed by then.",
+          "mood": "calm",
+          "voice": "",
+          "directions": [
+            "fact julian shift"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "text": "Wait—did you hear that?",
+          "mood": "surprised",
+          "voice": "",
+          "directions": [
+            "sound horn"
+          ]
+        },
+        {
+          "speaker": "Julian",
+          "text": "Right on time. Looks like the flood cleared up faster than expected.",
+          "mood": "smile",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "",
+          "text": "A blinding beam of light sweeps across the wet concrete as the train screeches to a halt.",
+          "mood": "",
+          "voice": "",
+          "directions": [
+            "sound train",
+            "flash white",
+            "shake 1.2",
+            "picture the_1148",
+            "quest last_train 2"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "text": "Thank goodness. Hey—thanks for keeping me company, Julian.",
+          "mood": "happy",
+          "voice": "",
+          "directions": [
+            "picture off",
+            "introduce julian"
+          ]
+        },
+        {
+          "speaker": "Julian",
+          "text": "Anytime. Just try not to miss the 11:48 tomorrow.",
+          "mood": "smile",
+          "voice": "",
+          "directions": []
+        },
+        {
+          "speaker": "",
+          "text": "The doors hiss open, and Maya steps inside, leaving the rain—and the strange attendant—behind on the empty platform.",
+          "mood": "",
+          "voice": "",
+          "directions": [
+            "sound doors",
+            "hide maya"
+          ]
+        }
+      ],
+      "choices": [],
+      "next": "",
+      "ending": "The 11:48",
+      "mapX": 620.0,
+      "mapY": 220.0,
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "passage": "4"
+    }
+  ]
+}

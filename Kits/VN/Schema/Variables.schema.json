@@ -1,0 +1,21 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Story",
+  "table": "Variables",
+  "row": "Variable",
+  "file": "VN/Variables.json",
+  "order": 15,
+  "description": "Numbers the story remembers.",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "type": "float",
+      "tip": "At the start."
+    }
+  ]
+}

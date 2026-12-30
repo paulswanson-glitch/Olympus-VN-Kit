@@ -1,0 +1,28 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Cast and places",
+  "table": "Sounds",
+  "row": "Sound",
+  "file": "VN/Sounds.json",
+  "order": 40,
+  "description": "Music, effects and voices.",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "clip",
+      "type": "asset",
+      "asset": "sound"
+    },
+    {
+      "name": "volume",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 1
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Game",
+  "table": "Rules",
+  "row": "VnRules",
+  "file": "VN/Rules.json",
+  "order": 0,
+  "description": "The game as a whole: its title, how words are shown, and what it says.",
+  "single": true,
+  "fields": [
+    {
+      "name": "title",
+      "type": "struct",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "subtitle",
+          "type": "string"
+        },
+        {
+          "name": "background",
+          "type": "ref",
+          "table": "Backgrounds"
+        },
+        {
+          "name": "music",
+          "type": "ref",
+          "table": "Sounds"
+        }
+      ],
+      "tip": "The title screen."
+    },
+    {
+      "name": "start",
+      "type": "ref",
+      "table": "Cards",
+      "tip": "The card a new game begins at. Empty: the story's own first card."
+    },
+    {
+      "name": "playerName",
+      "type": "string",
+      "default": "You",
+      "tip": "What {name} says until the player is asked."
+    },
+    {
+      "name": "text",
+      "type": "struct",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "float",
+          "default": 45,
+          "min": 1,
+          "tip": "Letters a second, at the middle of the player's own setting."
+        },
+        {
+          "name": "size",
+          "type": "float",
+          "default": 34,
+          "min": 10,
+          "tip": "At the player's Text Size of 100%."
+        },
+        {
+          "name": "autoWait",
+          "type": "float",
+          "default": 1.2,
+          "min": 0,
+          "tip": "Seconds Auto waits after a line, before what its length adds."
+        },
+        {
+          "name": "skipUnread",
+          "type": "bool",
+          "default": false,
+          "tip": "Skip also goes through lines never read before."
+        }
+      ],
+      "tip": "How words are shown."
+    },
+    {
+      "name": "look",
+      "type": "struct",
+      "fields": [
+        {
+          "name": "box",
+          "type": "color",
+          "default": [
+            0.03,
+            0.04,
+            0.08,
+            0.86
+          ],
+          "tip": "Behind the words."
+        },
+        {
+          "name": "words",
+          "type": "color",
+          "default": [
+            0.95,
+            0.95,
+            0.97,
+            1
+          ]
+        },
+        {
+          "name": "accent",
+          "type": "color",
+          "default": [
+            0.98,
+            0.78,
+            0.42,
+            1
+          ],
+          "tip": "What is chosen, and headings."
+        },
+        {
+          "name": "faint",
+          "type": "color",
+          "default": [
+            0.62,
+            0.66,
+            0.75,
+            1
+          ]
+        },
+        {
+          "name": "notSpeaking",
+          "type": "float",
+          "default": 0.55,
+          "min": 0,
+          "max": 1,
+          "tip": "How bright characters are while someone else speaks. 1: no change."
+        }
+      ],
+      "tip": "Colours."
+    },
+    {
+      "name": "affectionStages",
+      "type": "list",
+      "of": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "from",
+            "type": "float",
+            "tip": "Affection at which it begins."
+          }
+        ]
+      },
+      "tip": "What an affection is called, lowest first."
+    },
+    {
+      "name": "sounds",
+      "type": "struct",
+      "fields": [
+        {
+          "name": "choose",
+          "type": "ref",
+          "table": "Sounds"
+        },
+        {
+          "name": "item",
+          "type": "ref",
+          "table": "Sounds"
+        }
+      ],
+      "tip": "The game's own sounds."
+    },
+    {
+      "name": "messages",
+      "type": "struct",
+      "fields": [
+        {
+          "name": "gotItem",
+          "type": "string",
+          "default": "Received: {0}"
+        },
+        {
+          "name": "lostItem",
+          "type": "string",
+          "default": "Gave away: {0}"
+        },
+        {
+          "name": "quest",
+          "type": "string",
+          "default": "Journal: {0}"
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "default": "New entry: {0}"
+        },
+        {
+          "name": "picture",
+          "type": "string",
+          "default": "Added to the gallery: {0}"
+        },
+        {
+          "name": "saved",
+          "type": "string",
+          "default": "Saved"
+        },
+        {
+          "name": "unknownName",
+          "type": "string",
+          "default": "????",
+          "tip": "Whoever has not been introduced."
+        },
+        {
+          "name": "end",
+          "type": "string",
+          "default": "The End"
+        }
+      ],
+      "tip": "What the game says. {0} is the thing's name."
+    }
+  ]
+}

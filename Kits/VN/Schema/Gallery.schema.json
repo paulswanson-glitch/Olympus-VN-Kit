@@ -1,0 +1,21 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Things to find",
+  "table": "Gallery",
+  "row": "GalleryPicture",
+  "file": "VN/Gallery.json",
+  "order": 80,
+  "description": "Full-screen pictures, kept in the gallery once seen.",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "picture",
+      "type": "asset",
+      "asset": "texture"
+    }
+  ]
+}

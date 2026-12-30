@@ -1,0 +1,58 @@
+{
+ "olympus_scene": 1,
+ "entities": [
+  {
+   "id": 1,
+   "components": {
+    "Name": {
+     "value": "Visual Novel"
+    },
+    "VisualNovel": {
+     "showTitle": true,
+     "card": ""
+    }
+   }
+  },
+  {
+   "id": 2,
+   "components": {
+    "Name": {
+     "value": "Camera"
+    },
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "AudioListener": {},
+    "Camera": {
+     "fieldOfView": 60.0,
+     "nearClipPlane": 0.1,
+     "farClipPlane": 100.0,
+     "orthographic": false,
+     "orthographicSize": 5.0,
+     "backgroundColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "postProcessing": false
+    }
+   }
+  }
+ ]
+}

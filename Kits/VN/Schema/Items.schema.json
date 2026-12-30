@@ -1,0 +1,55 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Things to find",
+  "table": "Items",
+  "row": "Item",
+  "file": "VN/Items.json",
+  "order": 50,
+  "description": "What can be given to the player.",
+  "storyCards": {
+    "from": "props",
+    "source": "source",
+    "key": "sourceKey",
+    "name": "name",
+    "notes": "writersNotes"
+  },
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "picture",
+      "type": "asset",
+      "asset": "texture"
+    },
+    {
+      "name": "about",
+      "type": "text"
+    },
+    {
+      "name": "pages",
+      "type": "list",
+      "of": {
+        "type": "text"
+      },
+      "tip": "Something to read: a letter, a book."
+    },
+    {
+      "name": "writersNotes",
+      "type": "text",
+      "tip": "From the story file, for whoever is making the game. Never shown to the player."
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "tip": "The story this came from (a .twt in Assets). Empty: made here."
+    },
+    {
+      "name": "sourceKey",
+      "type": "string",
+      "tip": "Which card of that story it is."
+    }
+  ]
+}

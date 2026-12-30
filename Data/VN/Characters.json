@@ -1,0 +1,93 @@
+{
+  "olympus_data": 1,
+  "table": "Characters",
+  "rows": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "color": [
+        1.0,
+        0.62,
+        0.56,
+        1
+      ],
+      "player": true,
+      "place": "Left",
+      "height": 0.9,
+      "shape": 0.5,
+      "looks": [
+        {
+          "mood": "calm",
+          "picture": "Characters/maya_calm.png"
+        },
+        {
+          "mood": "worried",
+          "picture": "Characters/maya_worried.png"
+        },
+        {
+          "mood": "surprised",
+          "picture": "Characters/maya_surprised.png"
+        },
+        {
+          "mood": "happy",
+          "picture": "Characters/maya_happy.png"
+        }
+      ],
+      "showAffection": false,
+      "writersNotes": "Protagonist\nAnxious, observant.",
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "sourceKey": "1"
+    },
+    {
+      "id": "julian",
+      "name": "Julian",
+      "color": [
+        0.6,
+        0.78,
+        1.0,
+        1
+      ],
+      "unknown": true,
+      "place": "Right",
+      "height": 0.95,
+      "shape": 0.5,
+      "looks": [
+        {
+          "mood": "calm",
+          "picture": "Characters/julian_calm.png"
+        },
+        {
+          "mood": "smile",
+          "picture": "Characters/julian_smile.png"
+        }
+      ],
+      "facts": [
+        {
+          "id": "coffee",
+          "text": "Takes his coffee black, no sugar."
+        },
+        {
+          "id": "shift",
+          "text": "Only takes the midnight shift."
+        }
+      ],
+      "writersNotes": "Station attendant\nCalm, slightly mysterious station attendant.",
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "sourceKey": "2"
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "color": [
+        0.98,
+        0.86,
+        0.5,
+        1
+      ],
+      "showAffection": false,
+      "writersNotes": "Intercom voice",
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "sourceKey": "3"
+    }
+  ]
+}

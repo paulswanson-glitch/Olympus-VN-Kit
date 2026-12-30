@@ -1,0 +1,24 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Things to find",
+  "table": "Quests",
+  "row": "Quest",
+  "file": "VN/Quests.json",
+  "order": 60,
+  "description": "The Journal's threads.",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "stages",
+      "type": "list",
+      "of": {
+        "type": "string"
+      },
+      "tip": "What the Journal says at stage 1, 2, 3..."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Cast and places",
+  "table": "Characters",
+  "row": "Character",
+  "file": "VN/Characters.json",
+  "order": 20,
+  "description": "Who is in the story, and their looks.",
+  "storyCards": {
+    "from": "characters",
+    "source": "source",
+    "key": "sourceKey",
+    "name": "name",
+    "notes": "writersNotes"
+  },
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "color",
+      "type": "color",
+      "default": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tip": "Their name's colour."
+    },
+    {
+      "name": "player",
+      "type": "bool",
+      "tip": "The one the player is: called by the name the player typed, if they were asked for one."
+    },
+    {
+      "name": "unknown",
+      "type": "bool",
+      "tip": "Shown as ???? until the direction 'introduce'."
+    },
+    {
+      "name": "place",
+      "type": "enum",
+      "values": [
+        "Right",
+        "Left",
+        "Center"
+      ],
+      "tip": "Where they stand unless a direction says."
+    },
+    {
+      "name": "height",
+      "type": "float",
+      "default": 0.9,
+      "min": 0.1,
+      "max": 2,
+      "tip": "How tall their picture is, against the screen's height."
+    },
+    {
+      "name": "shape",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.05,
+      "max": 4,
+      "tip": "Their picture's width against its height."
+    },
+    {
+      "name": "looks",
+      "type": "list",
+      "of": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "mood",
+            "type": "string"
+          },
+          {
+            "name": "picture",
+            "type": "asset",
+            "asset": "texture"
+          }
+        ]
+      },
+      "tip": "The first is how they usually look. No picture: a plain figure stands in."
+    },
+    {
+      "name": "affection",
+      "type": "float",
+      "tip": "What they feel at the start."
+    },
+    {
+      "name": "showAffection",
+      "type": "bool",
+      "default": true,
+      "tip": "On the Cast screen."
+    },
+    {
+      "name": "about",
+      "type": "text",
+      "tip": "What the player reads on the Cast screen."
+    },
+    {
+      "name": "facts",
+      "type": "list",
+      "of": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "text",
+            "type": "string"
+          }
+        ]
+      },
+      "tip": "Added to the Cast screen by the direction 'fact'."
+    },
+    {
+      "name": "writersNotes",
+      "type": "text",
+      "tip": "From the story file, for whoever is making the game. Never shown to the player."
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "tip": "The story this came from (a .twt in Assets). Empty: made here."
+    },
+    {
+      "name": "sourceKey",
+      "type": "string",
+      "tip": "Which card of that story it is."
+    }
+  ]
+}

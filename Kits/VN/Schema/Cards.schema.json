@@ -1,0 +1,153 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Story",
+  "table": "Cards",
+  "row": "Card",
+  "file": "VN/Cards.json",
+  "order": 10,
+  "description": "The story: each card is a run of lines, then its choices or the card that follows.",
+  "storyImport": {
+    "source": "source",
+    "passage": "passage",
+    "title": "name",
+    "start": "start",
+    "background": "background",
+    "mapX": "mapX",
+    "mapY": "mapY",
+    "pages": "pages",
+    "pageSpeaker": "speaker",
+    "pageText": "text",
+    "choices": "choices",
+    "choiceText": "text",
+    "choiceNext": "next",
+    "next": "next",
+    "commands": true
+  },
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "start",
+      "type": "bool",
+      "tip": "Where the story begins."
+    },
+    {
+      "name": "background",
+      "type": "ref",
+      "table": "Backgrounds",
+      "tip": "Shown as the card begins. Empty: whatever is showing stays."
+    },
+    {
+      "name": "music",
+      "type": "ref",
+      "table": "Sounds",
+      "tip": "Played as the card begins. Empty: whatever is playing goes on."
+    },
+    {
+      "name": "pages",
+      "type": "list",
+      "of": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "speaker",
+            "type": "string",
+            "tip": "A character's id or name. Empty: narration."
+          },
+          {
+            "name": "text",
+            "type": "text"
+          },
+          {
+            "name": "mood",
+            "type": "string",
+            "tip": "The look the speaker takes for this line and keeps after."
+          },
+          {
+            "name": "voice",
+            "type": "ref",
+            "table": "Sounds"
+          },
+          {
+            "name": "directions",
+            "type": "list",
+            "of": {
+              "type": "string"
+            },
+            "tip": "What happens as the line begins, one a row: show maya worried left; music rain; give coffee. The manual lists them all."
+          }
+        ]
+      },
+      "tip": "The lines, in order."
+    },
+    {
+      "name": "choices",
+      "type": "list",
+      "of": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "text",
+            "type": "string",
+            "tip": "Empty, and the only one: the story goes on to it by itself."
+          },
+          {
+            "name": "next",
+            "type": "ref",
+            "table": "Cards"
+          },
+          {
+            "name": "onlyIf",
+            "type": "string",
+            "tip": "Offered only when this holds: affection(julian) >= 5 and has(coffee)."
+          },
+          {
+            "name": "showLocked",
+            "type": "bool",
+            "tip": "Shown greyed when it does not hold, rather than left out."
+          },
+          {
+            "name": "directions",
+            "type": "list",
+            "of": {
+              "type": "string"
+            },
+            "tip": "What choosing it does: affection julian +2."
+          }
+        ]
+      }
+    },
+    {
+      "name": "next",
+      "type": "ref",
+      "table": "Cards",
+      "tip": "Follows on, if there are no choices to make."
+    },
+    {
+      "name": "ending",
+      "type": "string",
+      "tip": "A card nothing follows is an ending: its name, kept in the player's record."
+    },
+    {
+      "name": "mapX",
+      "type": "float"
+    },
+    {
+      "name": "mapY",
+      "type": "float"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "tip": "The story this card was written in (a .twt or .yarn in Assets). Change its words there. Empty: written here."
+    },
+    {
+      "name": "passage",
+      "type": "string",
+      "tip": "Which passage of that story it is."
+    }
+  ]
+}

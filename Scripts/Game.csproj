@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The VN Kit demo's own C# code: components and systems the engine loads alongside the
+       Olympus API. Every .cs file in this folder (and those below it) is part of it. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Game</AssemblyName>
+    <RootNamespace>VnDemo</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- The fields of components are set by the engine and the editor, not by this code. -->
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0414</NoWarn>
+    <!-- Where the Olympus.dll it is built against is. The editor passes in its own; opened in an IDE, this one is used. -->
+    <OlympusManagedDir Condition="'$(OlympusManagedDir)' == '' And Exists('$(MSBuildThisFileDirectory)..\..\Olympus\build\release\managed\Olympus.dll')">$(MSBuildThisFileDirectory)..\..\Olympus\build\release\managed</OlympusManagedDir>
+    <OlympusManagedDir Condition="'$(OlympusManagedDir)' == ''">$(MSBuildThisFileDirectory)..\..\Olympus\build\debug\managed</OlympusManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Olympus's checks for game code, shown in the IDE as you type and in every build. -->
+    <Analyzer Include="$(OlympusManagedDir)\Olympus.Analyzers.dll" Condition="Exists('$(OlympusManagedDir)\Olympus.Analyzers.dll')" />
+    <Analyzer Include="$(OlympusManagedDir)\Olympus.Analyzers.CodeFixes.dll" Condition="Exists('$(OlympusManagedDir)\Olympus.Analyzers.CodeFixes.dll')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Kits in the project (Kits/<Kit>/Scripts: the JRPG kit's code...) are part of its code. -->
+    <Compile Include="..\Kits\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Compiled against the editor's Olympus.dll as it stands; not copied (Private=false). -->
+    <Reference Include="Olympus">
+      <HintPath>$(OlympusManagedDir)\Olympus.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

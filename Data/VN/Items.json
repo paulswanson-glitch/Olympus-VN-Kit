@@ -1,0 +1,15 @@
+{
+  "olympus_data": 1,
+  "table": "Items",
+  "rows": [
+    {
+      "id": "thermos",
+      "name": "Thermos",
+      "picture": "Pictures/Thermos.png",
+      "about": "Black, no sugar.",
+      "writersNotes": "Coffee, from the booth. Black, no sugar.",
+      "source": "Assets/Story/The Midnight Platform.twt",
+      "sourceKey": "1"
+    }
+  ]
+}

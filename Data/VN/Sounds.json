@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "id": "rain",
+      "name": "Rain on tin",
+      "clip": "Audio/rain.wav",
+      "volume": 0.7
+    },
+    {
+      "id": "chime",
+      "name": "Intercom chime",
+      "clip": "Audio/chime.wav",
+      "volume": 0.8
+    },
+    {
+      "id": "wind",
+      "name": "Wind and the loose sign",
+      "clip": "Audio/wind.wav",
+      "volume": 0.8
+    },
+    {
+      "id": "horn",
+      "name": "A train, far off",
+      "clip": "Audio/horn.wav",
+      "volume": 0.7
+    },
+    {
+      "id": "train",
+      "name": "The train comes in",
+      "clip": "Audio/train.wav",
+      "volume": 1
+    },
+    {
+      "id": "doors",
+      "name": "Train doors",
+      "clip": "Audio/doors.wav",
+      "volume": 0.9
+    },
+    {
+      "id": "choose",
+      "name": "A choice",
+      "clip": "Audio/choose.wav",
+      "volume": 0.6
+    },
+    {
+      "id": "item",
+      "name": "Something given",
+      "clip": "Audio/item.wav",
+      "volume": 0.7
+    }
+  ]
+}

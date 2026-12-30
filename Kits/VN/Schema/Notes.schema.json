@@ -1,0 +1,20 @@
+{
+  "olympus_data_schema": 1,
+  "kit": "VN",
+  "section": "Things to find",
+  "table": "Notes",
+  "row": "Note",
+  "file": "VN/Notes.json",
+  "order": 70,
+  "description": "The Journal's entries about the world.",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "text",
+      "type": "text"
+    }
+  ]
+}
